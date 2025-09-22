@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Basic Info</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+<style>
+    body{
+        background-color: rgb(202, 224, 220);
+    }
+</style>
+</head>
+<body>
+    <center>
+
+    <h1 style="font-family: 'Times New Roman', Times, serif; font-weight: bold; font-size: 200%;"> 🔥String Showcase: My Basic Info</h1>
+ <br>
+    <div class="form-group">
+<br>
+    <label for="name"> Name: </label>
+<br>
+    <input type="text" id="name" required>
+<br>
+    <label for="age"> Age: </label>
+<br>
+    <input type="text" id="age" required>
+    </div>
+    <br>
+    <label for="school"> School: </label>
+<br>
+    <input type="text" id="school" required>
+<br>
+<br>
+<button id="submit-btn"> Generate Message</button>
+
+
+<div id="output"></div>
+
+<py-config>
+  [[fetch]]
+  files = ["main.py"]
+</py-config>
+
+<script type="py" src="./main.py"></script>
+
+
+</center>
+</body>
+</html>
